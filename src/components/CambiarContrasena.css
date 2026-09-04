@@ -1,0 +1,11 @@
+.cambiarContrasena-btn {
+  background-color: #8e0633;
+  border-color: #8e0633;
+  color: white;
+}
+
+.cambiarContrasena-btn:hover {
+  background-color: #e15080;
+  border-color: #e15080;
+  color: white;
+}
