@@ -21,7 +21,7 @@ function CambiarContrasena() {
       <form onSubmit={handleSubmit}>
 
         <div className="mb-3">
-          <label className="form-label">Confirmar contraseña nueva</label>
+          <label className="form-label">Contraseña nueva</label>
           <div className="input-group">
             <input
               type={mostrarConfirmar ? "text" : "password"}
@@ -40,7 +40,7 @@ function CambiarContrasena() {
         </div>    
 
         <div className="mb-3">
-          <label className="form-label">Contraseña nueva</label>
+          <label className="form-label">Confirmar contraseña nueva</label>
           <div className="input-group">
             <input
               type={mostrarContrasena ? "text" : "password"}
@@ -56,16 +56,6 @@ function CambiarContrasena() {
               {mostrarContrasena ? "🙈" : "👁️"}
             </button>
           </div>
-        </div>
-
-        <div className="mb-3">
-          <label className="form-label">Confirmar contraseña nueva</label>
-          <input
-            type="password"
-            className="form-control"
-            value={confirmar}
-            onChange={(e) => setConfirmar(e.target.value)}
-          />
         </div>
 
         <button type="submit" className="btn cambiarContrasena-btn">
